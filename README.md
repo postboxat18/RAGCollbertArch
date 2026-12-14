@@ -1,5 +1,5 @@
 
-# 🧠✨ RAGArch ✨🧠
+# 🧠✨ RAGCollbertArch ✨🧠
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg?logo=python)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-3.x-lightgrey.svg?logo=flask)](https://flask.palletsprojects.com/)
