@@ -13,7 +13,7 @@
 
 ## 📖 About
 
-**RAGArch** is a lightweight, high-performance Flask-based API designed for advanced text retrieval using the **RAGatouille** library (backed by the state-of-the-art **ColBERTv2** model). It intelligently chunks input documents, indexes them on-the-fly, and retrieves the most contextually relevant snippets for any given query. 
+**RAGCollbertArch** is a lightweight, high-performance Flask-based API designed for advanced text retrieval using the **RAGatouille** library (backed by the state-of-the-art **ColBERTv2** model). It intelligently chunks input documents, indexes them on-the-fly, and retrieves the most contextually relevant snippets for any given query. 
 
 Built for speed and accuracy, this architecture leverages GPU acceleration (CUDA) and FAISS to deliver lightning-fast semantic search capabilities. 🔥
 
@@ -42,8 +42,8 @@ Built for speed and accuracy, this architecture leverages GPU acceleration (CUDA
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/postboxat18/RAGArch.git
-   cd RAGArch
+   git clone https://github.com/postboxat18/RAGCollbertArch.git
+   cd RAGCollbertArch
    
 
 2. **Create a virtual environment (recommended):**
@@ -98,7 +98,7 @@ curl -X POST http://localhost:9001/ \
 ## 📂 Project Structure
 
 ```text
-RAGArch/
+RAGCollbertArch/
 ├── 📁 .idea/                  # IDE configuration files
 ├── 📁 .ragatouille/           # ColBERT index storage directory
 │   └── 📁 colbert/
